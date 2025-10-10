@@ -1,0 +1,9 @@
+{
+	"name": "dineshadfacte",
+	"location": "southindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "a222ddd8-fc23-433c-b284-87ded5578ac9",
+		"tenantId": "44e5a31f-f3bf-4e90-8164-d428058c939b"
+	}
+}
