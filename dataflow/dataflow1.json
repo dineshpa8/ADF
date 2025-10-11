@@ -23,6 +23,9 @@
 			"transformations": [
 				{
 					"name": "join1"
+				},
+				{
+					"name": "derivedColumn1"
 				}
 			],
 			"scriptLines": [
@@ -40,12 +43,12 @@
 				"     allowSchemaDrift: true,",
 				"     validateSchema: false,",
 				"     ignoreNoFilesFound: false) ~> source2",
-				"source1, source2 join(source1@departmentid == source2@departmentid",
-				"     && source1@departmentid == source2@depname,",
+				"derivedColumn1, source2 join(toString(Employee.Department) == Department.depname,",
 				"     joinType:'inner',",
 				"     matchType:'exact',",
 				"     ignoreSpaces: false,",
-				"     broadcast: 'auto')~> join1"
+				"     broadcast: 'auto')~> join1",
+				"source1 derive(Department =  toString(Department)) ~> derivedColumn1"
 			]
 		}
 	}
