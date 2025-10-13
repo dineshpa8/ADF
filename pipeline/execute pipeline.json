@@ -12,7 +12,7 @@
 				"userProperties": [],
 				"typeProperties": {
 					"pipeline": {
-						"referenceName": "pipeline4",
+						"referenceName": "incrementaload using copy",
 						"type": "PipelineReference"
 					},
 					"waitOnCompletion": true
